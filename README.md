@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 30 | 11 |
+| 31 | 12 |
 
 ---
 
@@ -14,12 +14,13 @@
 
 - [Uncategorized](#uncategorized) (1)
 - [brute force](#brute-force) (6)
-- [constructive algorithms](#constructive-algorithms) (2)
-- [games](#games) (1)
+- [combinatorics](#combinatorics) (1)
+- [constructive algorithms](#constructive-algorithms) (3)
+- [games](#games) (2)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (5)
 - [implementation](#implementation) (22)
-- [math](#math) (12)
+- [math](#math) (13)
 - [number theory](#number-theory) (3)
 - [sortings](#sortings) (2)
 - [strings](#strings) (5)
@@ -43,11 +44,18 @@
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
 
+### combinatorics
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2030B | [Minimise Oneness](https://codeforces.com/contest/2030/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2030/B%20-%20Minimise%20Oneness/solution.cpp) |
+
 ### constructive algorithms
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1948A | [Special Characters](https://codeforces.com/contest/1948/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1948/A%20-%20Special%20Characters/solution.cpp) |
+| 2030B | [Minimise Oneness](https://codeforces.com/contest/2030/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2030/B%20-%20Minimise%20Oneness/solution.cpp) |
 | 2134A | [Painting With Two Colors](https://codeforces.com/contest/2134/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2134/A%20-%20Painting%20With%20Two%20Colors/solution.cpp) |
 
 ### games
@@ -55,6 +63,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.cpp) |
+| 2030B | [Minimise Oneness](https://codeforces.com/contest/2030/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2030/B%20-%20Minimise%20Oneness/solution.cpp) |
 
 ### geometry
 
@@ -109,6 +118,7 @@
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.cpp) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.cpp) |
 | 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
+| 2030B | [Minimise Oneness](https://codeforces.com/contest/2030/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2030/B%20-%20Minimise%20Oneness/solution.cpp) |
 | 2074B | [The Third Side](https://codeforces.com/contest/2074/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2074/B%20-%20The%20Third%20Side/solution.cpp) |
 | 2092A | [Kamilka and the Sheep](https://codeforces.com/contest/2092/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2092/A%20-%20Kamilka%20and%20the%20Sheep/solution.cpp) |
 | 2106A | [Dr. TC](https://codeforces.com/contest/2106/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2106/A%20-%20Dr.%20TC/solution.cpp) |

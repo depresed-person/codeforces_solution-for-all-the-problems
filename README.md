@@ -6,15 +6,15 @@
 
 | Total Problems | Topics |
 |---|---|
-| 29 | 11 |
+| 30 | 11 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (1)
-- [brute force](#brute-force) (5)
-- [constructive algorithms](#constructive-algorithms) (1)
+- [brute force](#brute-force) (6)
+- [constructive algorithms](#constructive-algorithms) (2)
 - [games](#games) (1)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (5)
@@ -38,6 +38,7 @@
 |---|---------|------------|----------|
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.cpp) |
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.cpp) |
+| 1948A | [Special Characters](https://codeforces.com/contest/1948/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1948/A%20-%20Special%20Characters/solution.cpp) |
 | 2106A | [Dr. TC](https://codeforces.com/contest/2106/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2106/A%20-%20Dr.%20TC/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
@@ -46,6 +47,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1948A | [Special Characters](https://codeforces.com/contest/1948/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1948/A%20-%20Special%20Characters/solution.cpp) |
 | 2134A | [Painting With Two Colors](https://codeforces.com/contest/2134/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2134/A%20-%20Painting%20With%20Two%20Colors/solution.cpp) |
 
 ### games

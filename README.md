@@ -6,24 +6,26 @@
 
 | Total Problems | Topics |
 |---|---|
-| 31 | 12 |
+| 32 | 14 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (1)
+- [binary search](#binary-search) (1)
 - [brute force](#brute-force) (6)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (3)
 - [games](#games) (2)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (5)
+- [greedy](#greedy) (6)
 - [implementation](#implementation) (22)
 - [math](#math) (13)
 - [number theory](#number-theory) (3)
 - [sortings](#sortings) (2)
-- [strings](#strings) (5)
+- [strings](#strings) (6)
+- [two pointers](#two-pointers) (1)
 
 ---
 
@@ -32,6 +34,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2263D | [Culling Game](https://codeforces.com/contest/2263/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2263/D%20-%20Culling%20Game/solution.cpp) |
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2025A | [Two Screens](https://codeforces.com/contest/2025/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2025/A%20-%20Two%20Screens/solution.cpp) |
 
 ### brute force
 
@@ -77,6 +85,7 @@
 |---|---------|------------|----------|
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.cpp) |
 | 1805B | [The String Has a Target](https://codeforces.com/contest/1805/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1805/B%20-%20The%20String%20Has%20a%20Target/solution.cpp) |
+| 2025A | [Two Screens](https://codeforces.com/contest/2025/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2025/A%20-%20Two%20Screens/solution.cpp) |
 | 2074B | [The Third Side](https://codeforces.com/contest/2074/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2074/B%20-%20The%20Third%20Side/solution.cpp) |
 | 2092A | [Kamilka and the Sheep](https://codeforces.com/contest/2092/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2092/A%20-%20Kamilka%20and%20the%20Sheep/solution.cpp) |
 | 2136A | [In the Dream](https://codeforces.com/contest/2136/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2136/A%20-%20In%20the%20Dream/solution.cpp) |
@@ -149,7 +158,14 @@
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.cpp) |
 | 785A | [Anton and Polyhedrons](https://codeforces.com/contest/785/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/785/A%20-%20Anton%20and%20Polyhedrons/solution.cpp) |
 | 1805B | [The String Has a Target](https://codeforces.com/contest/1805/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1805/B%20-%20The%20String%20Has%20a%20Target/solution.cpp) |
+| 2025A | [Two Screens](https://codeforces.com/contest/2025/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2025/A%20-%20Two%20Screens/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2025A | [Two Screens](https://codeforces.com/contest/2025/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2025/A%20-%20Two%20Screens/solution.cpp) |
 
 ---
 

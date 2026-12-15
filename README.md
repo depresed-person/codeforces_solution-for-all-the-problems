@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 32 | 14 |
+| 33 | 14 |
 
 ---
 
@@ -20,12 +20,12 @@
 - [games](#games) (2)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (6)
-- [implementation](#implementation) (22)
+- [implementation](#implementation) (23)
 - [math](#math) (13)
 - [number theory](#number-theory) (3)
 - [sortings](#sortings) (2)
-- [strings](#strings) (6)
-- [two pointers](#two-pointers) (1)
+- [strings](#strings) (7)
+- [two pointers](#two-pointers) (2)
 
 ---
 
@@ -112,6 +112,7 @@
 | 977A | [Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/977/A%20-%20Wrong%20Subtraction/solution.cpp) |
 | 1030A | [In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1030/A%20-%20In%20Search%20of%20an%20Easy%20Problem/solution.cpp) |
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.cpp) |
+| 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.cpp) |
 | 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
@@ -158,6 +159,7 @@
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.cpp) |
 | 785A | [Anton and Polyhedrons](https://codeforces.com/contest/785/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/785/A%20-%20Anton%20and%20Polyhedrons/solution.cpp) |
 | 1805B | [The String Has a Target](https://codeforces.com/contest/1805/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1805/B%20-%20The%20String%20Has%20a%20Target/solution.cpp) |
+| 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.cpp) |
 | 2025A | [Two Screens](https://codeforces.com/contest/2025/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2025/A%20-%20Two%20Screens/solution.cpp) |
 | 2132A | [Homework](https://codeforces.com/contest/2132/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2132/A%20-%20Homework/solution.cpp) |
 
@@ -165,6 +167,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.cpp) |
 | 2025A | [Two Screens](https://codeforces.com/contest/2025/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2025/A%20-%20Two%20Screens/solution.cpp) |
 
 ---

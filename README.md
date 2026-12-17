@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 35 | 15 |
+| 36 | 20 |
 
 ---
 
@@ -18,10 +18,15 @@
 - [brute force](#brute-force) (7)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (3)
+- [dfs and similar](#dfs-and-similar) (1)
+- [dp](#dp) (1)
+- [flows](#flows) (1)
 - [games](#games) (2)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (7)
-- [implementation](#implementation) (23)
+- [graph matchings](#graph-matchings) (1)
+- [graphs](#graphs) (1)
+- [greedy](#greedy) (8)
+- [implementation](#implementation) (24)
 - [math](#math) (15)
 - [number theory](#number-theory) (4)
 - [sortings](#sortings) (2)
@@ -74,6 +79,24 @@
 | 2030B | [Minimise Oneness](https://codeforces.com/contest/2030/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2030/B%20-%20Minimise%20Oneness/solution.cpp) |
 | 2134A | [Painting With Two Colors](https://codeforces.com/contest/2134/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2134/A%20-%20Painting%20With%20Two%20Colors/solution.cpp) |
 
+### dfs and similar
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1549B | [Gregor and the Pawn Game](https://codeforces.com/contest/1549/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1549/B%20-%20Gregor%20and%20the%20Pawn%20Game/solution.cpp) |
+
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1549B | [Gregor and the Pawn Game](https://codeforces.com/contest/1549/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1549/B%20-%20Gregor%20and%20the%20Pawn%20Game/solution.cpp) |
+
+### flows
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1549B | [Gregor and the Pawn Game](https://codeforces.com/contest/1549/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1549/B%20-%20Gregor%20and%20the%20Pawn%20Game/solution.cpp) |
+
 ### games
 
 | # | Problem | Difficulty | Solution |
@@ -87,11 +110,24 @@
 |---|---------|------------|----------|
 | 2074B | [The Third Side](https://codeforces.com/contest/2074/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2074/B%20-%20The%20Third%20Side/solution.cpp) |
 
+### graph matchings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1549B | [Gregor and the Pawn Game](https://codeforces.com/contest/1549/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1549/B%20-%20Gregor%20and%20the%20Pawn%20Game/solution.cpp) |
+
+### graphs
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1549B | [Gregor and the Pawn Game](https://codeforces.com/contest/1549/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1549/B%20-%20Gregor%20and%20the%20Pawn%20Game/solution.cpp) |
+
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.cpp) |
+| 1549B | [Gregor and the Pawn Game](https://codeforces.com/contest/1549/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1549/B%20-%20Gregor%20and%20the%20Pawn%20Game/solution.cpp) |
 | 1805B | [The String Has a Target](https://codeforces.com/contest/1805/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1805/B%20-%20The%20String%20Has%20a%20Target/solution.cpp) |
 | 1925B | [A Balanced Problemset?](https://codeforces.com/contest/1925/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1925/B%20-%20A%20Balanced%20Problemset%3F/solution.cpp) |
 | 2025A | [Two Screens](https://codeforces.com/contest/2025/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2025/A%20-%20Two%20Screens/solution.cpp) |
@@ -121,6 +157,7 @@
 | 977A | [Wrong Subtraction](https://codeforces.com/contest/977/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/977/A%20-%20Wrong%20Subtraction/solution.cpp) |
 | 1030A | [In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1030/A%20-%20In%20Search%20of%20an%20Easy%20Problem/solution.cpp) |
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.cpp) |
+| 1549B | [Gregor and the Pawn Game](https://codeforces.com/contest/1549/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1549/B%20-%20Gregor%20and%20the%20Pawn%20Game/solution.cpp) |
 | 1840A | [Cipher Shifer](https://codeforces.com/contest/1840/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1840/A%20-%20Cipher%20Shifer/solution.cpp) |
 | 1933B | [Turtle Math: Fast Three Task](https://codeforces.com/contest/1933/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1933/B%20-%20Turtle%20Math%3A%20Fast%20Three%20Task/solution.cpp) |
 | 2126A | [Only One Digit](https://codeforces.com/contest/2126/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2126/A%20-%20Only%20One%20Digit/solution.cpp) |

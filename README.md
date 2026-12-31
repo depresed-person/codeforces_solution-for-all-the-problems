@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 3 | 6 |
+| 4 | 7 |
 
 ---
 
@@ -14,8 +14,9 @@
 
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (2)
-- [constructive algorithms](#constructive-algorithms) (1)
+- [constructive algorithms](#constructive-algorithms) (2)
 - [divide and conquer](#divide-and-conquer) (1)
+- [greedy](#greedy) (1)
 - [math](#math) (2)
 - [number theory](#number-theory) (1)
 
@@ -39,12 +40,19 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1559A | [Mocha and Math](https://codeforces.com/contest/1559/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1559/A%20-%20Mocha%20and%20Math/solution.cpp) |
+| 1993B | [Parity and Sum](https://codeforces.com/contest/1993/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1993/B%20-%20Parity%20and%20Sum/solution.cpp) |
 
 ### divide and conquer
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2301C | [Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/2301/C%20-%20Learning%20Bitwise%20Operations/solution.cpp) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1993B | [Parity and Sum](https://codeforces.com/contest/1993/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/depresed-person/codeforces_solution-for-all-the-problems/blob/HEAD/1993/B%20-%20Parity%20and%20Sum/solution.cpp) |
 
 ### math
 
